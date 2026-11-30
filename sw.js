@@ -1,5 +1,5 @@
 // 車型報價通 offline cache. Bump VERSION whenever index.html is updated.
-const VERSION = 'v2026-11-30b';
+const VERSION = 'v2026-11-30d';
 const CACHE = 'baojiatong-' + VERSION;
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'favicon.ico',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
